@@ -14,7 +14,7 @@ x install CodeGPT
 
 ## Code insight
 
-Total: **7,538** lines of code across **69** files in the top 5 languages.
+Total: **7,539** lines of code across **69** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **7,538** lines of code across **69** files in the top 5 languages.
 | Svg | 886 | 0 | 7 | 1 |
 | Sh | 166 | 12 | 31 | 1 |
 | Makefile | 54 | 12 | 18 | 1 |
-| Dockerfile | 16 | 0 | 7 | 1 |
+| Dockerfile | 17 | 0 | 7 | 1 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **7,538** lines of code across **69** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.0` (2026-09-28)
-- **Last commit**: 2026-09-28
+- **Last commit**: 2026-12-19
 - **Assets in release**: 19
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **7,538** lines of code across **69** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 135 · **Open PRs**: 1 · **Closed issues**: 84 · **Open issues**: 9 · **Commits**: 549
+- **Releases**: 73 · **Merged PRs**: 137 · **Open PRs**: 1 · **Closed issues**: 84 · **Open issues**: 9 · **Commits**: 551
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 1 | 5 | 1 | 0 | 0 | 8 |
-| last180d | 2026-06-21 | 2 | 9 | 1 | 0 | 0 | 14 |
-| 360d | 2025-12-23 | 8 | 17 | 1 | 0 | 1 | 73 |
-| last720d | 2024-12-28 | 19 | 41 | 1 | 11 | 3 | 202 |
+| 30d | 2026-11-19 | 0 | 2 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-20 | 0 | 2 | 1 | 0 | 0 | 2 |
+| 90d | 2026-09-20 | 1 | 7 | 1 | 0 | 0 | 10 |
+| last180d | 2026-06-22 | 2 | 11 | 1 | 0 | 0 | 16 |
+| 360d | 2025-12-24 | 8 | 19 | 1 | 0 | 1 | 75 |
+| last720d | 2024-12-29 | 19 | 43 | 1 | 11 | 3 | 204 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for CodeGPT lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:00:23Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:16:21Z._
