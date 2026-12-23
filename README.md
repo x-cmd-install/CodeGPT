@@ -47,12 +47,12 @@ Total: **7,539** lines of code across **69** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-23 | 0 | 2 | 1 | 0 | 0 | 2 |
-| 90d | 2026-09-23 | 1 | 7 | 1 | 0 | 0 | 10 |
-| last180d | 2026-06-25 | 2 | 11 | 1 | 0 | 0 | 14 |
-| 360d | 2025-12-27 | 8 | 19 | 1 | 0 | 1 | 75 |
-| last720d | 2025-01-01 | 19 | 43 | 1 | 11 | 3 | 204 |
+| 30d | 2026-11-23 | 0 | 2 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-24 | 0 | 2 | 1 | 0 | 0 | 2 |
+| 90d | 2026-09-24 | 1 | 7 | 1 | 0 | 0 | 10 |
+| last180d | 2026-06-26 | 2 | 11 | 1 | 0 | 0 | 14 |
+| 360d | 2025-12-28 | 8 | 19 | 1 | 0 | 1 | 75 |
+| last720d | 2025-01-02 | 19 | 43 | 1 | 11 | 3 | 204 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for CodeGPT lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:00:15Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:54:37Z._
