@@ -14,11 +14,11 @@ x install CodeGPT
 
 ## Code insight
 
-Total: **7,539** lines of code across **69** files in the top 5 languages.
+Total: **8,470** lines of code across **74** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 6,403 | 747 | 961 | 65 |
+| Go | 7,334 | 813 | 1,056 | 70 |
 | Svg | 886 | 0 | 7 | 1 |
 | Sh | 166 | 12 | 31 | 1 |
 | Makefile | 54 | 12 | 18 | 1 |
@@ -31,52 +31,52 @@ Total: **7,539** lines of code across **69** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.8.0` (2026-09-28)
-- **Last commit**: 2026-12-19
+- **Latest**: `v1.9.0` (2026-12-26)
+- **Last commit**: 2026-12-26
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 1,503 · **Forks**: 132 · **Open issues**: 93 · **Contributors**: 31
+- **Stars**: 1,503 · **Forks**: 132 · **Open issues**: 93 · **Contributors**: 32
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 137 · **Open PRs**: 1 · **Closed issues**: 84 · **Open issues**: 9 · **Commits**: 551
+- **Releases**: 75 · **Merged PRs**: 138 · **Open PRs**: 0 · **Closed issues**: 84 · **Open issues**: 9 · **Commits**: 552
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-26 | 0 | 2 | 1 | 0 | 0 | 2 |
-| 90d | 2026-09-26 | 1 | 7 | 1 | 0 | 0 | 10 |
-| last180d | 2026-06-28 | 2 | 11 | 1 | 0 | 0 | 14 |
-| 360d | 2025-12-30 | 8 | 19 | 1 | 0 | 1 | 75 |
-| last720d | 2025-01-04 | 19 | 43 | 1 | 11 | 3 | 204 |
+| 30d | 2026-11-26 | 2 | 3 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-27 | 2 | 3 | 0 | 0 | 0 | 3 |
+| 90d | 2026-09-27 | 3 | 8 | 0 | 0 | 0 | 11 |
+| last180d | 2026-06-29 | 3 | 12 | 0 | 0 | 0 | 15 |
+| 360d | 2025-12-31 | 10 | 20 | 0 | 0 | 1 | 76 |
+| last720d | 2025-01-05 | 21 | 44 | 0 | 11 | 3 | 205 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/checksums.txt) | 1.7 KiB | `other` |
-| [CodeGPT-1.8.0-darwin-amd64](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-darwin-amd64) | 20.6 MiB | `native/darwin/x64` |
-| [CodeGPT-1.8.0-darwin-amd64.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-darwin-amd64.xz) | 5.5 MiB | `native/darwin/x64` |
-| [CodeGPT-1.8.0-darwin-arm64](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-darwin-arm64) | 19.3 MiB | `native/darwin/arm64` |
-| [CodeGPT-1.8.0-darwin-arm64.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-darwin-arm64.xz) | 4.8 MiB | `native/darwin/arm64` |
-| [CodeGPT-1.8.0-freebsd-amd64](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-freebsd-amd64) | 19.9 MiB | `other` |
-| [CodeGPT-1.8.0-freebsd-amd64.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-freebsd-amd64.xz) | 5.4 MiB | `other` |
-| [CodeGPT-1.8.0-linux-amd64](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-linux-amd64) | 20.4 MiB | `native/linux/x64` |
-| [CodeGPT-1.8.0-linux-amd64.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-linux-amd64.xz) | 5.5 MiB | `native/linux/x64` |
-| [CodeGPT-1.8.0-linux-arm-5](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-linux-arm-5) | 19.1 MiB | `native/linux/arm` |
-| [CodeGPT-1.8.0-linux-arm-5.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-linux-arm-5.xz) | 4.8 MiB | `native/linux/arm` |
-| [CodeGPT-1.8.0-linux-arm-6](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-linux-arm-6) | 19.0 MiB | `native/linux/arm` |
-| [CodeGPT-1.8.0-linux-arm-6.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-linux-arm-6.xz) | 4.8 MiB | `native/linux/arm` |
-| [CodeGPT-1.8.0-linux-arm-7](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-linux-arm-7) | 18.9 MiB | `native/linux/arm` |
-| [CodeGPT-1.8.0-linux-arm-7.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-linux-arm-7.xz) | 4.8 MiB | `native/linux/arm` |
-| [CodeGPT-1.8.0-linux-arm64](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-linux-arm64) | 19.0 MiB | `native/linux/arm64` |
-| [CodeGPT-1.8.0-linux-arm64.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-linux-arm64.xz) | 4.7 MiB | `native/linux/arm64` |
-| [CodeGPT-1.8.0-windows-amd64.exe](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-windows-amd64.exe) | 20.7 MiB | `native/win/x64` |
-| [CodeGPT-1.8.0-windows-amd64.exe.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-windows-amd64.exe.xz) | 5.5 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/checksums.txt) | 1.7 KiB | `other` |
+| [CodeGPT-1.9.0-darwin-amd64](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-darwin-amd64) | 20.8 MiB | `native/darwin/x64` |
+| [CodeGPT-1.9.0-darwin-amd64.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-darwin-amd64.xz) | 5.5 MiB | `native/darwin/x64` |
+| [CodeGPT-1.9.0-darwin-arm64](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-darwin-arm64) | 19.5 MiB | `native/darwin/arm64` |
+| [CodeGPT-1.9.0-darwin-arm64.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-darwin-arm64.xz) | 4.9 MiB | `native/darwin/arm64` |
+| [CodeGPT-1.9.0-freebsd-amd64](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-freebsd-amd64) | 20.1 MiB | `other` |
+| [CodeGPT-1.9.0-freebsd-amd64.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-freebsd-amd64.xz) | 5.4 MiB | `other` |
+| [CodeGPT-1.9.0-linux-amd64](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-linux-amd64) | 20.5 MiB | `native/linux/x64` |
+| [CodeGPT-1.9.0-linux-amd64.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-linux-amd64.xz) | 5.5 MiB | `native/linux/x64` |
+| [CodeGPT-1.9.0-linux-arm-5](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-linux-arm-5) | 19.2 MiB | `native/linux/arm` |
+| [CodeGPT-1.9.0-linux-arm-5.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-linux-arm-5.xz) | 4.8 MiB | `native/linux/arm` |
+| [CodeGPT-1.9.0-linux-arm-6](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-linux-arm-6) | 19.1 MiB | `native/linux/arm` |
+| [CodeGPT-1.9.0-linux-arm-6.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-linux-arm-6.xz) | 4.8 MiB | `native/linux/arm` |
+| [CodeGPT-1.9.0-linux-arm-7](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-linux-arm-7) | 19.1 MiB | `native/linux/arm` |
+| [CodeGPT-1.9.0-linux-arm-7.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-linux-arm-7.xz) | 4.8 MiB | `native/linux/arm` |
+| [CodeGPT-1.9.0-linux-arm64](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-linux-arm64) | 19.1 MiB | `native/linux/arm64` |
+| [CodeGPT-1.9.0-linux-arm64.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-linux-arm64.xz) | 4.7 MiB | `native/linux/arm64` |
+| [CodeGPT-1.9.0-windows-amd64.exe](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-windows-amd64.exe) | 20.9 MiB | `native/win/x64` |
+| [CodeGPT-1.9.0-windows-amd64.exe.xz](https://github.com/appleboy/CodeGPT/releases/download/v1.9.0/CodeGPT-1.9.0-windows-amd64.exe.xz) | 5.6 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -87,4 +87,4 @@ Install metadata for CodeGPT lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:54:57Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:53:35Z._
