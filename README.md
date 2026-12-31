@@ -37,7 +37,7 @@ Total: **8,470** lines of code across **74** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,504 · **Forks**: 133 · **Open issues**: 93 · **Contributors**: 32
+- **Stars**: 1,504 · **Forks**: 134 · **Open issues**: 93 · **Contributors**: 32
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **8,470** lines of code across **74** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 3 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-31 | 2 | 3 | 1 | 0 | 0 | 3 |
-| 90d | 2026-10-01 | 2 | 3 | 1 | 0 | 0 | 3 |
-| last180d | 2026-07-03 | 3 | 12 | 1 | 0 | 0 | 15 |
-| 360d | 2026-01-04 | 10 | 20 | 1 | 0 | 1 | 54 |
-| last720d | 2025-01-09 | 21 | 44 | 1 | 11 | 3 | 205 |
+| 30d | 2026-12-01 | 2 | 3 | 1 | 0 | 0 | 3 |
+| last60d | 2026-11-01 | 2 | 3 | 1 | 0 | 0 | 3 |
+| 90d | 2026-10-02 | 2 | 3 | 1 | 0 | 0 | 3 |
+| last180d | 2026-07-04 | 3 | 12 | 1 | 0 | 0 | 15 |
+| 360d | 2026-01-05 | 10 | 19 | 1 | 0 | 1 | 54 |
+| last720d | 2025-01-10 | 21 | 44 | 1 | 11 | 3 | 205 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for CodeGPT lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:11:53Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:16:23Z._
